@@ -1,0 +1,15 @@
+.container{
+    height: 100vh;
+    width: 100vw;
+    background-color: rgb(105, 121, 134);
+}
+.qdr{
+    height: 300px;
+    width: 300px;
+    background-color: rgb(199, 228, 96);
+    display: flex;
+}
+.finalColuna{
+    display: flex;
+    align-items: flex-end;
+}
